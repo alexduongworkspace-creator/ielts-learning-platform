@@ -1,0 +1,2 @@
+import {courses} from '@/lib/mock-data'; import {CourseCard} from '@/components/CourseCard';
+export default function Courses(){return <main className="container py-16"><span className="pill">Courses</span><h1 className="mt-4 text-4xl font-black">Choose your IELTS pathway</h1><p className="muted mt-3 max-w-2xl">Explore structured courses designed around different target bands.</p><div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">{courses.map(c=><CourseCard key={c.id} course={c}/>)}</div></main>}
